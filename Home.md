@@ -20,7 +20,7 @@ The search bar directs users to the corresponding profile page.
 
 ## Future Features
 ### Donate USDC Button
-Allows users to send donations in USDC to support other users
+Allows users to send donations in USDC. Users should also have the option to do private encrypted donations. 
 
 ### Message User using XMTP
 Integrate XMTP to enable users to send direct messages 
